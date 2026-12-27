@@ -1,0 +1,10 @@
+# Power BI rebuild
+
+Power BI Desktop was unavailable in the standard executable and registered App Paths locations on the build host. This is a source package. DAX and Power Query need to be loaded and validated in Desktop. Generated files are in `outputs/bi`. Refresh them with `python evidence.py`.
+
+1. Define the text parameter and function in [Import.pq](Import.pq). Disable load for the function.
+2. Define query Ledger as `ReadCsv("Ledger", {{"Month",type text},{"Account",type text},{"Cents",Int64.Type}})`. Use the same function for Account and Entity with their keys as text. Import Budget with Month as text and its four cents columns as Int64.Type. Import Forecast with Month as text and RevenueCents as Int64.Type. Import Scenario with Cents as Int64.Type.
+3. Add a Date table with `CALENDAR(DATE(2022,12,1),DATE(2026,12,31))` and mark it as a date table. Link Date[Date] to Month in each dated fact. Link Account[Account] to Ledger[Account] and Entity[Entity] to Ledger[Entity] and Budget[Entity]. Use single direction from dimensions to facts. For shared product and channel filters, use a distinct union of their values from both facts and relate them separately.
+4. Add each expression from [Measures.dax](Measures.dax) individually. Format ratios as percentages and monetary measures in USD. Use Month and Entity slicers. Keep the scenario table disconnected and select one measure per visual.
+5. Build an executive page with Revenue, Operating profit, the monthly line and a variance matrix by entity. Build a profitability page with product and channel. Add drill-through to Ledger lines using shared entity and product dimensions. Add forecast revenue and scenario pages. A cash working-capital page needs cumulative balance measures before period filters are applied.
+6. Compare Jan–Dec 2025 Group totals with `outputs/evidence.json`. Presence of the Eliminations entity is required for consolidated balance reporting. The independent export check covers CSV ledger aggregates and the budget source. It cannot validate DAX runtime behavior.

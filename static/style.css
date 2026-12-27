@@ -1,0 +1,53 @@
+*{box-sizing:border-box}body{margin:0;color:#182e36;background:#f7f7f2;font-family:"Segoe UI",Arial,sans-serif;font-size:14px}button,input,select{font:inherit}button,select{cursor:pointer}button{background:#195847;color:white;border:1px solid transparent;border-radius:5px;padding:9px 14px;font-weight:600}button:hover{filter:brightness(.92)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c37e35;outline-offset:2px}.secondary{color:#234338;background:white;border:1px solid #ccd4cc}#shell{display:grid;grid-template-columns:214px minmax(0,1fr);min-height:100vh}[hidden],#shell[hidden]{display:none!important}aside{background:#153c33;color:#eaf2e9;padding:32px 16px 20px;display:flex;flex-direction:column}.brand{font:600 32px Georgia,serif;letter-spacing:-1px;display:flex;align-items:center;gap:10px}.brand b{font:italic bold 28px Georgia;color:#193e34;background:#c7deab;border-radius:8px 1px 8px 1px;padding:1px 10px}.org{font-size:12px;color:#c6d8cb;margin:10px 0 26px}nav small,.eyebrow{display:block;color:#537163;font-size:10px;font-weight:750;text-transform:uppercase;letter-spacing:1.6px}nav small{color:#afcbb9;margin:22px 9px 7px}nav button{width:100%;background:transparent;color:#dbe7dc;text-align:left;font-size:13px;padding:9px 11px;font-weight:500}nav .active{background:#30594c;color:white;box-shadow:inset 3px 0 #c6dfaa}.profile{margin-top:auto;padding:32px 8px 0}.profile button{display:block;background:transparent;color:#c4d5ca;padding:6px 0;font-size:12px}header{padding:19px 4%;border-bottom:1px solid #d9dfd6;background:#fcfcf8;display:flex;justify-content:space-between;font-size:12px;color:#52645c}header i{padding:0 9px;color:#a3b0a5}.currency b{margin-left:8px}.page{max-width:1590px;margin:auto;padding:32px 4%}.mast,.row,.head{display:flex;align-items:center;justify-content:space-between;gap:15px}h1,h2,h3,p{margin:0}h1{font:normal clamp(31px,3vw,48px) Georgia,serif;letter-spacing:-1.6px;margin:6px 0 18px}h2{font:normal 24px Georgia;margin-bottom:5px}h3{font-size:16px}.filters,.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}.filters{border-block:1px solid #d4dbd1;padding:13px 0}.filters label{display:flex;align-items:center;gap:8px}.filters select{background:#fff}label,.sub,p{color:#53675d;font-size:12px}label{display:grid;gap:5px}input,select{border:1px solid #c8d1c7;background:#fff;color:#233e33;border-radius:4px;padding:7px 9px;min-width:0}#status{margin:10px 0;color:#924a2b;min-height:6px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#ecf0e6;border:1px solid #d3dccd;border-radius:8px;margin-bottom:18px;padding:20px 0}.metric{padding:0 19px;border-right:1px solid #cdd7c9}.metric:last-child{border:0}.metric strong{display:block;font:normal clamp(21px,2.3vw,37px) Georgia;margin:7px 0;color:#163d32}.metric span{font-size:11px;color:#556b5c}.grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(220px,1fr);gap:16px}.panel{background:#fff;border:1px solid #d7ded5;border-radius:8px;padding:21px;margin-bottom:16px;min-width:0}.panel>p,.head+p{margin:3px 0 14px}.chart{width:100%;height:auto;display:block;margin-top:12px}.legend{font-size:11px;color:#52695c}.legend b{color:#287058}.legend em{color:#a7673d}.rank{border-top:1px solid #dce1da;padding:13px 0}.rank .row{font-size:13px}.bar{height:5px;background:#e8eee6;border-radius:3px;margin-top:8px}.bar i{display:block;height:5px;background:#41745f;border-radius:3px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}th{font-weight:600;color:#56705f;font-size:11px;background:#f2f5ee}th,td{padding:10px 9px;border-bottom:1px solid #e2e7df;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}tbody tr:hover{background:#f6f8f2}.controls{margin:14px 0}.controls input{max-width:165px}.casegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}.good{color:#216a48}.bad{color:#9c5338}.loginbox{max-width:425px;margin:12vh auto;padding:35px;background:white;border:1px solid #d5ddd3;border-radius:12px}.loginbox form{display:grid;gap:15px;margin:24px 0 12px}.loginbox h1{font-size:34px;margin-top:35px}.loginbox>button{width:100%}.loginbox p{margin:9px 0}.action{background:none;color:#266547;padding:3px;border:0;text-decoration:underline}.compact{margin-top:14px}svg text{font:12px "Segoe UI",sans-serif;fill:#5a6b60}@media(max-width:1000px){#shell{grid-template-columns:165px minmax(0,1fr)}.grid{grid-template-columns:1fr}.filters label{display:grid}.page{padding:23px 3%}}@media(max-width:700px){#shell{display:block}aside{padding:12px}.org,.profile strong,nav small,.currency{display:none}.brand{font-size:24px}nav{display:flex;overflow:auto;margin-top:10px}nav button{width:auto;white-space:nowrap}.profile{position:absolute;right:15px;top:12px;margin:0;padding:0}.metrics{grid-template-columns:1fr 1fr;row-gap:20px}.metric:nth-child(2){border:0}header{padding:12px}.panel{padding:14px}.filters{gap:8px}.filters select{max-width:140px}.mast button{font-size:11px}.loginbox{margin:8vh 12px}}
+body{background:#f3f6f5;color:#152e32;font-family:Inter,"Segoe UI",Arial,sans-serif}
+#shell{grid-template-columns:226px minmax(0,1fr)}
+aside{background:#102f30;position:sticky;top:0;height:100vh;overflow:auto;padding:27px 16px}
+.brand{padding-left:10px;letter-spacing:-1.4px;font:600 31px Georgia}
+.brand b{background:#bce9c8;color:#103e36}
+.org{margin:13px 10px 20px;padding-bottom:22px;border-bottom:1px solid #ffffff27}
+nav button{padding:11px 12px;font-weight:500;border-radius:6px;margin:1px 0}
+nav button:hover{background:#214344}
+nav .active{background:#22524f;box-shadow:inset 3px 0 #96e4bf}
+nav small{color:#90bcb3;margin:22px 12px 8px}
+header{background:white;padding:17px 3.6%}
+.page{padding:28px 3.6%}
+.eyebrow{display:none}
+.mast{margin-bottom:19px}
+h1{margin:0;font:600 clamp(24px,2.3vw,36px) "Segoe UI",sans-serif;letter-spacing:-1.2px}
+h2{font:600 18px "Segoe UI",sans-serif;letter-spacing:-.45px}
+.filters{padding:0;border:0;gap:18px}
+.filters select{font-weight:600;padding:7px 11px}
+#export{color:#145b4b;border-color:#b5cec3}
+.metrics{background:#fff;border:1px solid #d9e2de;padding:22px 0}
+.metric{padding:0 24px}
+.metric strong{font:600 clamp(22px,2.15vw,35px) "Segoe UI",sans-serif;letter-spacing:-1.2px;font-variant-numeric:tabular-nums}
+.metric label{font-weight:600;font-size:13px}
+.metric span{font-size:12px}
+.metric:first-child span{color:#126849;font-weight:600}
+.panel{border-color:#d9e2de;padding:21px 23px}
+.grid{grid-template-columns:minmax(0,2fr) minmax(275px,1fr)}
+.legend{margin:18px 0 0;font-size:12px}
+.legend em{font-style:normal;font-weight:600}
+.month-hit{fill:transparent;cursor:pointer}
+.month-hit:hover{fill:#38746912}
+.mix,.mix div{display:grid;place-items:center;border-radius:50%}
+.mix{width:151px;height:151px;margin:17px auto}
+.mix div{background:white;width:119px;height:119px;font-size:22px;font-weight:600;align-content:center}
+.mix small{font-weight:400;color:#587269;font-size:11px;margin-top:3px}
+.allocation{display:grid;grid-template-columns:1fr auto 49px;font-size:12px;padding:8px 0;border-top:1px solid #ebeeec}
+.allocation span:last-child{text-align:right;color:#526a60}
+.allocation i{display:inline-block;width:9px;height:9px;margin-right:9px;border-radius:2px}
+.bridge{background:#e2f0e9;color:#164c42;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px;padding:13px 20px;border-radius:7px;font-size:13px}
+.bridge span b{margin-left:6px}
+.action{font-weight:600;text-decoration:none}
+.action:hover{text-decoration:underline}
+th,td{padding:12px 10px}
+th{background:#f3f6f5}
+td:first-child{font-weight:600}
+td .bad{color:#ae4f31}
+.loginbox{padding:40px;box-shadow:0 16px 50px #173e3510}
+.loginbox .brand{padding:0;color:#164e40}
+.loginbox h1{margin:30px 0 10px}
+.loginbox input,.loginbox select,.loginbox button{padding:12px}
+@media(max-width:1100px){.grid{grid-template-columns:1fr}.metric{padding:0 12px}}
+@media(max-width:700px){aside{height:auto;position:relative;padding:12px}.filters{gap:8px}.panel{padding:16px}.metric span{font-size:11px}.bridge{align-items:flex-start;flex-direction:column}.profile{top:16px}.page{padding:20px 12px}.mast{gap:6px}.brand{font-size:24px}}

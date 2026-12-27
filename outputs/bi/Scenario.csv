@@ -1,0 +1,33 @@
+Scenario,Measure,Cents
+Baseline,Revenue,649624800
+Baseline,Gross profit,232080560
+Baseline,EBITDA,60393342
+Baseline,Operating profit,48873342
+Baseline,Net income,30895709
+Baseline,Working capital,49816380
+Baseline,Cash impact vs reference,0
+Baseline,Break-even revenue,494476133
+Conservative,Revenue,597654816
+Conservative,Gross profit,194307080
+Conservative,EBITDA,24815255
+Conservative,Operating profit,13295255
+Conservative,Net income,4212144
+Conservative,Working capital,57453216
+Conservative,Cash impact vs reference,-34320401
+Conservative,Break-even revenue,550653925
+Expected,Revenue,669113544
+Expected,Gross profit,239042977
+Expected,EBITDA,63647590
+Expected,Operating profit,52127590
+Expected,Net income,33336395
+Expected,Working capital,51310872
+Expected,Cash impact vs reference,946194
+Expected,Break-even revenue,503634250
+Optimistic,Revenue,715626680
+Optimistic,Gross profit,264678901
+Optimistic,EBITDA,90796290
+Optimistic,Operating profit,79276290
+Optimistic,Net income,53697920
+Optimistic,Working capital,54802464
+Optimistic,Cash impact vs reference,17816127
+Optimistic,Break-even revenue,474255147

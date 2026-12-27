@@ -1,0 +1,12 @@
+Revenue USD = -DIVIDE(CALCULATE(SUM(Ledger[Cents]), Account[Account] = "4000"),100)
+COGS USD = DIVIDE(CALCULATE(SUM(Ledger[Cents]), Account[Account] = "5000"),100)
+Gross profit USD = [Revenue USD] - [COGS USD]
+Gross margin = DIVIDE([Gross profit USD], [Revenue USD])
+Original revenue budget USD = DIVIDE(SUM(Budget[RevenueCents]),100)
+Revenue variance USD = [Revenue USD] - [Original revenue budget USD]
+Revenue variance % = DIVIDE([Revenue variance USD], [Original revenue budget USD])
+Operating profit USD = [Gross profit USD] - DIVIDE(CALCULATE(SUM(Ledger[Cents]), Account[Account] IN {"6100","6200","6300"}),100)
+Revenue prior year USD = CALCULATE([Revenue USD], SAMEPERIODLASTYEAR('Date'[Date]))
+Revenue YTD USD = TOTALYTD([Revenue USD], 'Date'[Date])
+Forecast revenue USD = DIVIDE(SUM(Forecast[RevenueCents]),100)
+Scenario USD = DIVIDE(SUM(Scenario[Cents]),100)

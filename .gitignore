@@ -1,0 +1,11 @@
+__pycache__/
+*.sqlite*
+.env
+.venv/
+instance/
+node_modules/
+build/
+.pytest_cache/
+*.inspect.ndjson
+~$*.xlsx
+~$*.pptx

@@ -1,0 +1,17 @@
+Account,Label,Class
+1000,Cash,Asset
+1100,Receivables,Asset
+1200,Inventory,Asset
+1300,Intercompany receivable,Asset
+1500,"Plant and equipment, net",Asset
+2000,Trade payables,Liability
+2100,Intercompany payable,Liability
+2200,Borrowings,Liability
+3000,Contributed capital,Equity
+4000,Revenue,Revenue
+5000,Cost of sales,Expense
+6100,Payroll,Expense
+6200,Distribution,Expense
+6300,Depreciation,Expense
+7100,Interest,Expense
+7200,Tax,Expense
